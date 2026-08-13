@@ -1,0 +1,15 @@
+{
+  "name": "FMEF - زمالة طب الأسرة",
+  "short_name": "FMEF",
+  "description": "منصة تحضير امتحان الزمالة المصرية في طب الأسرة",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1B2A3D",
+  "theme_color": "#1B2A3D",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    { "src": "/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
